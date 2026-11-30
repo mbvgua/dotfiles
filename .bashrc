@@ -43,4 +43,5 @@ export PATH=$PATH:$HOME/go/bin
 # opencode
 export PATH=/home/mbugua/.opencode/bin:$PATH
 
+# terraform
 complete -C /usr/bin/terraform terraform

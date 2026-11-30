@@ -1,7 +1,7 @@
-# these are commands not real files
+# these are targets not real files
 .PHONY: help install-stow symlink-dotfiles install
 
-# default command to run if no targets provided
+# default target to run when you just run "make" with no targets
 .DEFAULT: help
 
 help: ## Show this help message

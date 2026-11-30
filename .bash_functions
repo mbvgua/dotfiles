@@ -30,11 +30,17 @@ md2pdf() {
     local output_file="${2:-${1%.md}.pdf}"  # default output is <input>.pdf
 
     pandoc "$input_file" -o "$output_file" \
-        --pdf-engine=pdflatex \
+        --pdf-engine=lualatex \
         --toc --toc-depth=2 \
         -V geometry:margin=1in \
         -V fontsize=11pt \
         -V colorlinks=true
+}
+
+# how many articles are in an rss feed
+countarticles (){
+    local feed_url="$1"
+    curl -sL "$feed_url" | grep -c "<item>"
 }
 
 # extract files cleanly

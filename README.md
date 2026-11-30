@@ -1,4 +1,4 @@
-<h1 style="text-align: center;"> ~/.dotfiles </h1>
+<h1  align="center"> ~/.dotfiles </h1>
 
 ![desktop](./desktop.png)
 

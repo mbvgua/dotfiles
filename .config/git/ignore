@@ -1,17 +1,44 @@
-# environment variables
+# --- python stuff --------------------------------------------------------------------------------
+# secret environment variables
 .env
+.env.*
+!.env.example
+!.env-example
 
-# virtual environment
+# virtual environments
 .venv/
+venv/
 .env/
+env/
 
-# web dev
+# jupyter notebook checkpoints
+*.ipynb
+*.ipynb_checkpoints
+
+# dev sqlite database and any throwaway test databases
+instance/
+*.db_sqlite3
+*.db
+*.sqlite
+*.sqlite3
+# python bytecode caches
+*__pycache__/
+*.py[cod]
+
+# test and coverage artefacts
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# --- node stuff ----------------------------------------------------------------------------------
 dist/
 node_modules/
 package-lock.json
 *.log
 output.*
 
-# vim
+# --- vim stuff -----------------------------------------------------------------------------------
 *~
 .*.swp

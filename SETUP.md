@@ -41,5 +41,5 @@ Navigate to your `$HOME` directory and:
     ./install
 
     # create symlinks to necessary files
-    stow .
+    make symlink
 ```
