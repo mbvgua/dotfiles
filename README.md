@@ -2,7 +2,7 @@
 
 ![desktop](./desktop.png)
 
-These are config files important enough for version controll. I use them on my daily driver and they are managed using [stow](https://www.gnu.org/software/stow/).
+Config files important enough for version control. Used on my daily driver and managed using [stow](https://www.gnu.org/software/stow/).
 
 To get started, run make:
 
