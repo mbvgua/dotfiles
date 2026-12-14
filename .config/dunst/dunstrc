@@ -351,3 +351,4 @@
     default_icon = dialog-warning
     script = "$HOME/.local/scripts/alert_critical"
 
+# vim: set filetype=config :

@@ -116,3 +116,5 @@ clean(){
     sudo dnf clean packages
     sudo dnf clean all
 }
+
+# vim: set filetype=sh :

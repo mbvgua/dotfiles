@@ -83,6 +83,7 @@ local parsers = {
 	"python",
 	"sql",
 	"luadoc",
+	"kotlin",
 	"nginx",
 	"yaml",
 	"html",

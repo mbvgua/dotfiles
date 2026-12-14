@@ -6,14 +6,17 @@ return {
 	-- enabled = false,
 	opts = {
 		formatters_by_ft = {
-			html = { "prettierd", "prettier", stop_after_first = true },
-			css = { "prettierd", "prettier", stop_after_first = true },
-			javascript = { "prettierd", "prettier", stop_after_first = true },
-			typescript = { "prettierd", "prettier", stop_after_first = true },
-			lua = { "stylua" },
-			python = { "black" },
+			-- essentials
 			c = { "clangd" },
 			cpp = { "clangd" },
+			python = { "black" },
+			lua = { "stylua" },
+			kotlin = { "ktfmt" },
+			typescript = { "prettierd", "prettier", stop_after_first = true },
+			javascript = { "prettierd", "prettier", stop_after_first = true },
+			-- markup
+			html = { "prettierd", "prettier", stop_after_first = true },
+			css = { "prettierd", "prettier", stop_after_first = true },
 			markdown = { "prettier" },
 			terraform = { "terraform_fmt" },
 			tf = { "terraform_fmt" },

@@ -194,6 +194,7 @@ return {
 			jsonls = {}, -- json
 			yamlls = {}, -- yaml
 			taplo = {}, -- tomml
+			kotlin_language_server = {}, --kotlin
 		}
 
 		-- To check the current status of installed tools and/or manually install
@@ -206,7 +207,8 @@ return {
 			"stylua", -- lua
 			"prettier", -- js/ts
 			"prettierd", -- js/ts but on a dedicated daemon
-			"hclfmt",
+			"hclfmt", -- terraform/hcl stuff
+			"ktfmt", -- kotlin
 		})
 		require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
 

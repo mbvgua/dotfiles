@@ -116,6 +116,12 @@ misc_apps() {
 
     print_info "Installing AWS CLI v2..."
     curl -fsSL https://awscli.amazonaws.com/v2/install.sh | bash
+
+    print_info "Installing SdkMan cli, Kotlin & Gradle..."
+    curl -s "https://get.sdkman.io" | bash
+    source "$HOME/.sdkman/bin/sdkman-init.sh"
+    sdk install kotlin
+    sdk install gradle
 }
 
 # --- IMPLEMENTATION --- #

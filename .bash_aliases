@@ -73,3 +73,6 @@ alias wn="xprop WM_CLASS"
 # fonts stuff
 alias fonts="fc-cache -fv"
 alias ls-fonts="fc-list : family , style"
+
+# always confuse between x64 & arm
+alias arch="uname -m"
